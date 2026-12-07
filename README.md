@@ -50,6 +50,7 @@ See the [User's Guide](UsersGuide.md) for downloads, runtimes, installation and 
 
 ## 🗺️ Roadmap
 
+* 2026-11-26: Fix: IDE error for multiple frameworks
 * 2026-11-26: Fix: Build.bat builds the .NET 3.5 project with Visual Studio's MSBuild
 * 2026-06-20: Add: Multi targets: Separate project for .NET 3.5
 * 2026-06-19: Add: Multi targets: .NET 4.8, 8.0, 10.0
